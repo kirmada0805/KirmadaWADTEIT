@@ -1,0 +1,135 @@
+/* Edge Tech Landing Page Styles */
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333; 
+    margin: 0; 
+    line-height: 1.6;
+    background: #fcfcfc;
+}
+
+.container { 
+    max-width: 1100px; 
+    margin: auto; 
+    padding: 0 20px; 
+}
+
+/* Navigation */
+nav { 
+    padding: 25px 0; 
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+nav .container { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo { 
+    font-size: 24px; 
+    font-weight: 800; 
+    color: #1e3a8a; 
+    text-decoration: none; 
+}
+
+.links a { 
+    margin-left: 30px; 
+    text-decoration: none; 
+    color: #555; 
+    font-weight: 600; 
+    transition: 0.3s;
+}
+
+.links a:hover { color: #1e3a8a; }
+
+/* Header / Hero */
+header { 
+    padding: 100px 0; 
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: #fff;
+}
+
+header h1 { 
+    font-size: 64px; 
+    line-height: 1.1; 
+    margin: 0 0 20px; 
+}
+
+header p { 
+    font-size: 20px; 
+    max-width: 600px; 
+    margin-bottom: 40px; 
+    opacity: 0.9;
+}
+
+/* Buttons */
+.btn, .btn-primary { 
+    display: inline-block; 
+    padding: 12px 30px; 
+    border-radius: 6px; 
+    font-weight: 700; 
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn { 
+    background: #1e3a8a; 
+    color: #fff; 
+}
+
+.btn-primary { 
+    background: #fff; 
+    color: #1e3a8a; 
+}
+
+.btn:hover, .btn-primary:hover { 
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Features / Courses */
+section { padding: 80px 0; }
+h2 { 
+    font-size: 36px; 
+    text-align: center; 
+    margin-bottom: 50px; 
+}
+
+.grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px; 
+}
+
+.card { 
+    background: #fff; 
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+}
+
+.card h3 { margin-bottom: 15px; color: #1e3a8a; }
+.card p { color: #666; }
+
+/* About Section */
+.about { background: #f4f7f6; text-align: center; }
+.about p { max-width: 800px; margin: auto; font-size: 18px; }
+
+/* Footer */
+footer { 
+    background: #111; 
+    color: #888; 
+    padding: 60px 0; 
+    text-align: center; 
+}
+
+footer p { margin-bottom: 20px; }
+.footer-links a { color: #555; margin: 0 15px; text-decoration: none; }
+.footer-links a:hover { color: #fff; }
+
+@media (max-width: 768px) {
+    header h1 { font-size: 40px; }
+}

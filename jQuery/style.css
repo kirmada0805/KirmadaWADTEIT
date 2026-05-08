@@ -1,0 +1,26 @@
+/* Basic Styles for College Info App */
+
+body { 
+    font-family: Arial, sans-serif; 
+}
+
+.ui-header { 
+    background-color: #004a99 !important; 
+    color: #ffffff !important; 
+    text-shadow: none !important;
+}
+
+.ui-content { 
+    text-align: center; 
+    padding: 25px !important; 
+}
+
+.ui-footer { 
+    background-color: #eeeeee !important; 
+    border: none !important; 
+    text-shadow: none !important;
+}
+
+h2 { 
+    color: #004a99; 
+}

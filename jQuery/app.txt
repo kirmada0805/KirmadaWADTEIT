@@ -1,0 +1,44 @@
+Explanation of index.html (jQuery Mobile Application)
+
+Overview:
+The `index.html` file is the main entry point for the "College Info App". It utilizes HTML5 and the jQuery Mobile framework (version 1.4.5) to build a Single-Page Application (SPA) structure. Instead of loading separate HTML files for different pages, multiple "pages" are defined within this single file using specific `data-role="page"` attributes. jQuery Mobile handles the navigation and transitions between these virtual pages automatically.
+
+Detailed Breakdown:
+
+1. Document Structure & Setup:
+- `<!DOCTYPE html>`: Declares the document as an HTML5 document.
+- `<meta name="viewport" content="width=device-width, initial-scale=1">`: Crucial for mobile responsiveness. It ensures the page renders at the width of the device screen and sets the initial zoom level to 1.
+- jQuery Mobile Dependencies (Lines 6-9): Includes the required CSS and JavaScript files from a CDN to apply the mobile UI styling and functionality.
+  - `jquery.mobile-1.4.5.min.css`: The stylesheet for jQuery Mobile themes and UI components.
+  - `jquery-1.11.1.min.js`: The core jQuery library required by jQuery Mobile.
+  - `jquery.mobile-1.4.5.min.js`: The jQuery Mobile library script.
+- `style.css`: Links an external custom stylesheet to override or add specific styles.
+
+2. Page Architecture (Single-Page Application):
+The application contains three distinct logical "pages" represented by `<div>` containers with `data-role="page"`. 
+
+a) Home Page (`<div data-role="page" id="home">`):
+- `data-role="header"`: Contains the page title ("City College").
+- `role="main" class="ui-content"`: The main content area of the page.
+- Information Blocks (`ui-body ui-body-a ui-corner-all`): Uses jQuery Mobile's built-in structural classes to create visually distinct box containers with rounded corners and a specific theme (theme 'a') for the "About Us" and "Latest News" sections.
+- Navigation List (`<ul data-role="listview" data-inset="true">`): Creates a styled, inset list acting as the main menu. 
+  - `data-role="list-divider"`: Creates a distinct section header in the list ("Main Menu").
+  - The list items contain anchor links (`href="#courses"` and `href="#contact"`) that target the IDs of other page containers within the same file. jQuery Mobile intercepts these links to transition to those virtual pages smoothly.
+- `data-role="footer"`: A footer section at the bottom of the page.
+
+b) Courses Page (`<div data-role="page" id="courses">`):
+- Header contains a "Back" button: `<a href="#home" data-icon="back">Back</a>`. The `data-icon="back"` attribute automatically styles it with a back arrow icon. Clicking it returns to the Home page.
+- Content Area: Displays a simple, un-inset list view (`<ul data-role="listview">`) of the available courses.
+
+c) Contact Page (`<div data-role="page" id="contact">`):
+- Header contains the same "Back" button to return home.
+- Content Area: Displays contact information (email, phone).
+- `<button>Call Us</button>`: A standard HTML button that jQuery Mobile automatically styles into a mobile-friendly touch target.
+
+Summary of jQuery Mobile `data-role` Attributes Used:
+- `page`: Defines a container representing a single screen or page view.
+- `header`: Defines the top toolbar/header section of a page.
+- `main` / `ui-content`: Defines the main scrollable content area.
+- `footer`: Defines the bottom toolbar/footer section.
+- `listview`: Transforms a standard HTML `<ul>` or `<ol>` into a touch-friendly mobile list.
+- `list-divider`: Groups list items under a specific heading.

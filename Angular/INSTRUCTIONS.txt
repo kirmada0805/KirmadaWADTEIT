@@ -1,0 +1,35 @@
+# How to Run This Project
+
+Follow these steps to get the project up and running on your local machine.
+
+## Prerequisites
+
+Ensure you have **Node.js** and **npm** installed on your system.
+You can download them from [nodejs.org](https://nodejs.org/).
+
+## Setup Instructions
+
+1. **Open a Terminal/Command Prompt** in the project's root directory (`WAD2C`).
+
+2. **Install Dependencies**
+   Run the following command to install all necessary packages:
+   ```bash
+   npm install
+   ```
+
+3. **Start the Development Server**
+   Run the following command to start the Angular development server:
+   ```bash
+   npm start
+   ```
+   *Alternatively, if you have the Angular CLI installed globally, you can use `ng serve`.*
+
+4. **Access the Application**
+   Once the server has started successfully, open your web browser and navigate to:
+   [http://localhost:4200](http://localhost:4200)
+
+## Other Useful Commands
+
+- **Build for Production**: `npm run build` (Artifacts will be in the `dist/` folder)
+- **Run Tests**: `npm test`
+- **Linting/Formatting**: `npx prettier --write .`

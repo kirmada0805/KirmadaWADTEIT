@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>College Info App</title>
+    <!-- jQuery Mobile Files -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Home Page -->
+    <div data-role="page" id="home">
+        <div data-role="header"><h1>City College</h1></div>
+        <div role="main" class="ui-content">
+            <h2>Welcome</h2>
+            <p>Your one-stop guide for college info.</p>
+            
+            <div class="ui-body ui-body-a ui-corner-all">
+                <h3>About Us</h3>
+                <p>City College is committed to excellence in education and research since 1995.</p>
+            </div>
+
+            <ul data-role="listview" data-inset="true">
+                <li data-role="list-divider">Main Menu</li>
+                <li><a href="#courses">Our Courses</a></li>
+                <li><a href="#contact">Contact Support</a></li>
+            </ul>
+
+            <div class="ui-body ui-body-a ui-corner-all" style="margin-top: 20px;">
+                <h3>Latest News</h3>
+                <p>• Admission for 2024 is now OPEN!</p>
+                <p>• Tech Fest starts next Monday.</p>
+            </div>
+        </div>
+        <div data-role="footer"><h4>© 2024 College</h4></div>
+    </div>
+
+    <!-- Courses Page -->
+    <div data-role="page" id="courses">
+        <div data-role="header">
+            <a href="#home" data-icon="back">Back</a>
+            <h1>Courses</h1>
+        </div>
+        <div role="main" class="ui-content">
+            <ul data-role="listview">
+                <li>B.Tech - Computer Science</li>
+                <li>BBA - Management</li>
+                <li>B.Sc - Physics</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <div data-role="page" id="contact">
+        <div data-role="header">
+            <a href="#home" data-icon="back">Back</a>
+            <h1>Contact</h1>
+        </div>
+        <div role="main" class="ui-content">
+            <p>Email: info@college.com</p>
+            <p>Phone: 123-456-7890</p>
+            <button>Call Us</button>
+        </div>
+    </div>
+
+</body>
+</html>

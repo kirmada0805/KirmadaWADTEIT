@@ -1,0 +1,16 @@
+Explanation of server.js:
+
+1. `const express = require('express');`
+This line imports the 'express' module, which is a fast, unopinionated, minimalist web framework for Node.js. It provides a robust set of features for web and mobile applications.
+
+2. `const app = express();`
+This line creates an Express application instance. The `app` object conventionally denotes the Express application. You use this object to set up your server configuration, routes, and middleware.
+
+3. `app.use(express.static('public'));`
+This sets up a built-in Express middleware function called `express.static`. It instructs the application to serve static files (like HTML, CSS, client-side JavaScript, images, etc.) from a folder named 'public' in the root directory. Because of this line, files like `public/index.html` or `public/style.css` become accessible via the browser without needing to write custom routes for them.
+
+4. `app.listen(3000, () => { ... });`
+This method starts a web server and binds it to listen for connections on the specified host and port (in this case, port 3000). 
+
+5. `console.log('Server started: http://localhost:3000');`
+This is an anonymous callback function that is triggered as soon as the server successfully starts listening. It prints a helpful message to the console so the developer knows the server is running and where to access it in a web browser.

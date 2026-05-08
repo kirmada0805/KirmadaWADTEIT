@@ -1,0 +1,52 @@
+Here is a detailed explanation of the code in `script.js` and `display.html`.
+
+---
+
+### `script.js` Explanation
+
+This script is responsible for handling the registration form submission, sending a mock AJAX request, saving the user data locally, and redirecting the user.
+
+1. **Event Listener (`document.getElementById('regForm').addEventListener(...)`)**:
+   - The script waits for the form with the ID `regForm` to be submitted. 
+   - It attaches an asynchronous (`async`) function to execute when the 'submit' event occurs.
+
+2. **Prevent Default Behavior (`e.preventDefault()`)**:
+   - This stops the browser from performing its default action of refreshing the page when a form is submitted. This allows the script to handle the data processing manually.
+
+3. **Collecting Form Data**:
+   - It constructs a `user` object by fetching the values entered in the HTML input fields corresponding to the IDs `name`, `email`, and `password`.
+
+4. **AJAX POST Request (Mock)**:
+   - The `fetch` API is used to simulate sending data to a backend server asynchronously (AJAX). 
+   - It sends a `POST` request to a placeholder API (`https://jsonplaceholder.typicode.com/posts`).
+   - The `user` object is converted to a JSON string (`JSON.stringify(user)`) and sent as the request body. Note that this is a mock request and the response isn't being strictly processed, but `await` ensures the code waits for the request to complete.
+
+5. **Local Storage Handling**:
+   - **Retrieve**: It attempts to fetch previously saved users from the browser's `localStorage` under the key `'users'`. If no users exist, it defaults to an empty array (`'[]'`). It parses this JSON string into a JavaScript array using `JSON.parse()`.
+   - **Update**: The new `user` object is appended (`push`) to this `users` array.
+   - **Save**: The updated array is converted back into a JSON string (`JSON.stringify()`) and saved back into `localStorage`. This ensures data persists even if the user refreshes or closes the page.
+
+6. **Feedback and Navigation**:
+   - An `alert('Saved!')` notifies the user of a successful registration.
+   - `window.location.href = 'display.html'` redirects the user to the `display.html` page to view the registered users.
+
+---
+
+### `display.html` Explanation
+
+This HTML document reads the user data saved in `localStorage` and displays it on the screen.
+
+1. **HTML Structure**:
+   - Defines a standard HTML document with a `<head>` and a `<body>`.
+   - Includes a link to an external CSS file (`style.css`) for visual styling.
+   - The main content area is inside a `<div>` with the class `card`.
+   - It has an empty `<div id="list"></div>` which acts as a container where the JavaScript will insert the user data.
+   - A link (`<a>`) is provided to navigate back to the registration page (`index.html`).
+
+2. **Inline JavaScript (`<script>` block)**:
+   - **Retrieve Data**: Similar to `script.js`, it reads the `'users'` data from `localStorage` and parses it into a JavaScript array. If no data exists, it defaults to an empty array.
+   - **Generate Output**: 
+     - It uses the `.map()` array method to iterate over each user (`u`) in the `users` array.
+     - For each user, it generates a snippet of HTML string (a template literal) containing the user's name (in bold) and their email: `<div class="user-item"><strong>${u.name}</strong> - ${u.email}</div>`.
+     - The `.join('')` method merges all these individual HTML strings into one large string.
+   - **Render to DOM**: Finally, it takes this combined HTML string and sets it as the `innerHTML` of the `<div id="list"></div>`. This causes the browser to render the list of registered users dynamically.

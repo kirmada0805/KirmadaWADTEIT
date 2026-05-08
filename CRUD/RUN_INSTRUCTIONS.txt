@@ -1,0 +1,34 @@
+# How to Run This Project
+
+## Prerequisites
+1. **Node.js**: Ensure you have Node.js installed on your machine.
+2. **MongoDB**: Ensure MongoDB is installed and running locally on `mongodb://127.0.0.1:27017`.
+
+## Setup Steps
+1. **Install Dependencies**:
+   Open your terminal in this directory and run:
+   ```bash
+   npm install
+   ```
+
+2. **Configure Environment (Optional)**:
+   Ensure the `.env` file exists and has the correct port and database URI:
+   ```text
+   PORT=5000
+   MONGODB_URI=mongodb://127.0.0.1:27017/simple_crud
+   ```
+
+3. **Start the Server**:
+   Run the following command:
+   ```bash
+   npm start
+   ```
+
+4. **Access the Application**:
+   Open your browser and navigate to:
+   `http://localhost:5000`
+
+## Project Structure
+- `server.js`: The backend Express server.
+- `public/`: Contains the frontend static files (HTML, CSS, JS).
+- `.env`: Environment variables.
